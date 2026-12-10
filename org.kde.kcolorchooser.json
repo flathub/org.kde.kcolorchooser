@@ -18,8 +18,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kcolorchooser-26.08.3.tar.xz",
-                    "sha256": "23b5b4a6a081cb775631059a7b2ea29fed669354c970a28db6256d06b84a6a90",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kcolorchooser-26.12.0.tar.xz",
+                    "sha256": "6bfda46a869552c61e9a67c840dba9e31f8011d2b4b2b18c824c793bfbe09e9d",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
